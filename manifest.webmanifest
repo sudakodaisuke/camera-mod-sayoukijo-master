@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "カメラ改造版 作用機序マスター",
+  "short_name": "カメラ改造版",
+  "description": "カメラ改造版の薬理作用機序トレーナーです。カード学習とクイズで国試頻出薬を短く復習できます。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f5f2",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
